@@ -11,7 +11,7 @@
 
   <text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#56C7E8">AT A GLANCE</text>
   <text x="40" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Live numbers from my work</text>
-  <text x="1160" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA6D4">Updated automatically &#183; Dec 2026</text>
+  <text x="1160" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA6D4">Updated automatically &#183; Jan 2027</text>
 
   <g transform="translate(40, 118)">
     <rect width="262" height="118" rx="12" fill="#12235C" stroke="#1E3A8A"/>
